@@ -3,7 +3,7 @@
     <title>Константин Евдокимов</title>
     <link href="https://e-codo.github.io/design/feed.xml" rel="self" />
     <link href="https://e-codo.github.io/design" />
-    <updated>2026-11-19T11:01:48+05:00</updated>
+    <updated>2026-12-06T00:48:06+05:00</updated>
     <author>
         <name>Константин Евдокимов</name>
     </author>
@@ -479,7 +479,7 @@
     </blockquote>
 
     <blockquote class="blockquote quote-accent">
-      3. <b>Городской шик.</b> Элегантный, слегка дерзкий образ в локации возле премиального автомобиля в городе. Триггер на статус и стиль для аудитории, которая ценит статус и харизму.
+      3. <b>Около городской шик. Папарацци.</b> Элегантный, слегка дерзкий образ в локации возле премиального автомобиля в городе. Триггер на статус и стиль для аудитории, которая ценит статус и харизму.
     </blockquote>
 
     <h4 id="gotovye-prevyu-dlya-testa-ctr">
@@ -489,18 +489,18 @@
   <div  class="gallery-wrapper">
     <div class="gallery" data-columns="3">
       <figure class="gallery__item">
-      <a href="https://e-codo.github.io/design/media/posts/8/gallery/056-2-2.png" data-size="1792x2400">
-        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/056-2-2-thumbnail.webp" height="1029" width="768" alt="" >
+      <a href="https://e-codo.github.io/design/media/posts/8/gallery/08-2.png" data-size="1125x1500">
+        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/08-2-thumbnail.webp" height="1024" width="768" alt="" >
       </a>
       
     </figure><figure class="gallery__item">
-      <a href="https://e-codo.github.io/design/media/posts/8/gallery/056-3-2.png" data-size="1792x2400">
-        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/056-3-2-thumbnail.webp" height="1029" width="768" alt="" >
+      <a href="https://e-codo.github.io/design/media/posts/8/gallery/9.png" data-size="1125x1500">
+        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/9-thumbnail.webp" height="1024" width="768" alt="" >
       </a>
       
     </figure><figure class="gallery__item">
-      <a href="https://e-codo.github.io/design/media/posts/8/gallery/056-1-2.png" data-size="1792x2400">
-        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/056-1-2-thumbnail.webp" height="1029" width="768" alt="" >
+      <a href="https://e-codo.github.io/design/media/posts/8/gallery/10-2.png" data-size="1125x1500">
+        <img loading="lazy" src="https://e-codo.github.io/design/media/posts/8/gallery/10-2-thumbnail.webp" height="1024" width="768" alt="" >
       </a>
       
     </figure>
